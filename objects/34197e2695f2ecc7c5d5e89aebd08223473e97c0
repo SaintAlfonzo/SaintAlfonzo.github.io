@@ -21,6 +21,11 @@
           "editable": false,
           "sha1": "ce1cdaeca527bf52097c6f3291b31fe149ed56e6"
         },
+        "kubejs/pack_server_files.json": {
+          "size": "4344",
+          "editable": false,
+          "sha1": "037ca32468a5ee12ad63e965ba279903d3112bb2"
+        },
         "licenses/resource_packs.txt": {
           "size": "1981",
           "editable": false,
@@ -98,6 +103,12 @@
           "sha1": "e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5",
           "murmur": "3310488925"
         },
+        "mods/creativecommon-1.3.0.jar": {
+          "size": "1503823",
+          "editable": false,
+          "sha1": "4b99e35839be732b02eb91a8250086a990efc9d4",
+          "murmur": "17825572"
+        },
         "mods/curios-forge-1.19.2-5.1.6.4.jar": {
           "size": "288916",
           "editable": false,
@@ -122,11 +133,23 @@
           "sha1": "cf09c1be6d8950e3f7551f02f141818aee5a3ec0",
           "murmur": "200539124"
         },
+        "mods/kubejs-forge-1902.6.2-build.73.jar": {
+          "size": "1562312",
+          "editable": false,
+          "sha1": "7977da0e43c0aafbcdfdb3dbcb06d2987a5f33af",
+          "murmur": "644893122"
+        },
         "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar": {
           "size": "188661",
           "editable": false,
           "sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
           "murmur": "1678799689"
+        },
+        "mods/rhino-forge-1902.2.3-build.284.jar": {
+          "size": "1719247",
+          "editable": false,
+          "sha1": "964b684c5f94918be9fa2d4c77934dba8773c8cf",
+          "murmur": "3234742533"
         },
         "mods/roomForTwo-0.2.0-ce-19.2-01.jar": {
           "size": "76333",
@@ -245,9 +268,9 @@
       },
       "merges": {
         "options.txt": {
-          "size": "1111",
+          "size": "1019",
           "editable": true,
-          "sha1": "b0d46d9093d5dfd48baac913c8bbe1b1653a0e66"
+          "sha1": "fb8f006b9efe203800a66e9b4743bd54a1d22469"
         }
       }
     }
