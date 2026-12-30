@@ -16,6 +16,11 @@
       "conflicts": [],
       "compatiblePlatforms": [],
       "files": {
+        "config/curios-client.toml": {
+          "size": "687",
+          "editable": false,
+          "sha1": "ce1cdaeca527bf52097c6f3291b31fe149ed56e6"
+        },
         "licenses/resource_packs.txt": {
           "size": "1981",
           "editable": false,
@@ -116,12 +121,6 @@
           "editable": false,
           "sha1": "cf09c1be6d8950e3f7551f02f141818aee5a3ec0",
           "murmur": "200539124"
-        },
-        "mods/nock_enough_arrows-1.19.2-1.2.0.jar": {
-          "size": "409407",
-          "editable": false,
-          "sha1": "e265f588c77c647ba9ff29e121cee727a02df468",
-          "murmur": "3063204699"
         },
         "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar": {
           "size": "188661",
@@ -246,9 +245,9 @@
       },
       "merges": {
         "options.txt": {
-          "size": "1019",
+          "size": "1111",
           "editable": true,
-          "sha1": "fb8f006b9efe203800a66e9b4743bd54a1d22469"
+          "sha1": "b0d46d9093d5dfd48baac913c8bbe1b1653a0e66"
         }
       }
     }
