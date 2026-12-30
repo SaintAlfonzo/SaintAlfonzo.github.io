@@ -16,6 +16,11 @@
       "conflicts": [],
       "compatiblePlatforms": [],
       "files": {
+        "config/curios-client.toml": {
+          "size": "687",
+          "editable": false,
+          "sha1": "ce1cdaeca527bf52097c6f3291b31fe149ed56e6"
+        },
         "licenses/resource_packs.txt": {
           "size": "1981",
           "editable": false,
