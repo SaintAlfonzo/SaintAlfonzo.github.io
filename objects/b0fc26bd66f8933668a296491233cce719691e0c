@@ -1,0 +1,123 @@
+{
+"schema": 1,
+"version": "test",
+"minecraft": "1.19.2",
+"forge": "43.3.9",
+"files": {
+"kubejs/server_scripts/pipeline_test.js": {
+"sha1": "a02310cca1861bb774984ac2e451ecf1e517f756",
+"size": 224
+},
+"mods/Bookshelf-Forge-1.19.2-16.3.20.jar": {
+"sha1": "0129da71db70f19703cd594d6d931b465e6a963f",
+"size": 320523,
+"url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/IL6yVQcP/Bookshelf-Forge-1.19.2-16.3.20.jar"
+},
+"mods/Clumps-forge-1.19.2-9.0.0+14.jar": {
+"sha1": "fa1ea47e0da5a219355bd5b6cf5df6e821b2baf8",
+"size": 19083,
+"url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3GURrv52/Clumps-forge-1.19.2-9.0.0%2B14.jar"
+},
+"mods/CreativeCore_FORGE_v2.11.28_mc1.19.2.jar": {
+"sha1": "455061d6b23b35b7f75aabadc9a522a464b68201",
+"size": 1116183,
+"url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FHuLs5LQ/CreativeCore_FORGE_v2.11.28_mc1.19.2.jar"
+},
+"mods/ElytraBombing-Forge-1.19.2-1.0.0.jar": {
+"sha1": "e9b9b994e0c1600bcb76384d208c067568beb2a3",
+"size": 11009,
+"hand": true
+},
+"mods/PuzzlesLib-v4.4.3-1.19.2-Forge.jar": {
+"sha1": "ad531f214a2def16ff670cc94c0ea2ab40773b09",
+"size": 395272,
+"url": "https://cdn.modrinth.com/data/QAGBst4M/versions/UbCrBSit/PuzzlesLib-v4.4.3-1.19.2-Forge.jar"
+},
+"mods/appleskin-forge-mc1.19-2.4.2.jar": {
+"sha1": "20f4e36e5c78bdef303683ccb96d77b2036da3ce",
+"size": 46991,
+"url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/forge-mc1.19-2.4.2/appleskin-forge-mc1.19-2.4.2.jar"
+},
+"mods/architectury-6.6.92-forge.jar": {
+"sha1": "16fad847d50aa4363180c73afb782e76d53f3656",
+"size": 559099,
+"url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/96L7fC9l/architectury-6.6.92-forge.jar"
+},
+"mods/automodpack-5.0.0-rc.12-pr607.jar": {
+"sha1": "dd322b17cdbf6b03d116bc4593994a1eb1165b85",
+"size": 3694570
+},
+"mods/badpackets-forge-0.2.3.jar": {
+"sha1": "22d57703594013418aeed69563d9b1018efe5cd5",
+"size": 27879,
+"url": "https://cdn.modrinth.com/data/ftdbN0KK/versions/VTOW8XR6/badpackets-forge-0.2.3.jar"
+},
+"mods/balm-forge-1.19.2-4.6.0.jar": {
+"sha1": "26e05173447e692783eb6a92197f6bf45d894e54",
+"size": 314084,
+"url": "https://mediafilez.forgecdn.net/files/4751/735/balm-forge-1.19.2-4.6.0.jar"
+},
+"mods/cloth-config-8.3.134-forge.jar": {
+"sha1": "e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5",
+"size": 1176412,
+"url": "https://cdn.modrinth.com/data/9s6osm5g/versions/qqCHdFw2/cloth-config-8.3.134-forge.jar"
+},
+"mods/creativecommon-1.3.0.jar": {
+"sha1": "7898d7bab324955aa56a81c8ec3461ab03955d1a",
+"size": 1504556
+},
+"mods/curios-forge-1.19.2-5.1.6.4.jar": {
+"sha1": "a55e17db774bd5ab957966a09b42297ceafc70e1",
+"size": 288916,
+"url": "https://mediafilez.forgecdn.net/files/5843/737/curios-forge-1.19.2-5.1.6.4.jar"
+},
+"mods/ferritecore-5.0.3-forge.jar": {
+"sha1": "59245ec84ca1e3639237f5a04fe6f7556a9ec2bb",
+"size": 116824,
+"url": "https://cdn.modrinth.com/data/uXXizFIs/versions/CtXsUUz6/ferritecore-5.0.3-forge.jar"
+},
+"mods/jei-1.19.2-forge-11.8.1.1034.jar": {
+"sha1": "ede94c970271f169a89269cc3c10f88c22328052",
+"size": 1177872,
+"url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/LIkb8oaL/jei-1.19.2-forge-11.8.1.1034.jar"
+},
+"mods/kotlinforforge-3.12.0-all.jar": {
+"sha1": "cf09c1be6d8950e3f7551f02f141818aee5a3ec0",
+"size": 7365976,
+"url": "https://cdn.modrinth.com/data/ordsPcFz/versions/NBn3sEQk/kotlinforforge-3.12.0-all.jar"
+},
+"mods/kubejs-forge-1902.6.2-build.73.jar": {
+"sha1": "7977da0e43c0aafbcdfdb3dbcb06d2987a5f33af",
+"size": 1562312,
+"url": "https://cdn.modrinth.com/data/umyGl7zF/versions/ByN6240z/kubejs-forge-1902.6.2-build.73.jar"
+},
+"mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar": {
+"sha1": "79ebc5e66a5ee3ce92afb340e693d506e97361a0",
+"size": 188661,
+"url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+},
+"mods/rhino-forge-1902.2.3-build.284.jar": {
+"sha1": "964b684c5f94918be9fa2d4c77934dba8773c8cf",
+"size": 1719247,
+"url": "https://cdn.modrinth.com/data/sk9knFPE/versions/6m33q64a/rhino-forge-1902.2.3-build.284.jar"
+},
+"mods/roomForTwo-0.2.0-ce-19.2-01.jar": {
+"sha1": "a0c5fcdcc8ed38450f1b34c397f3098351cd0da5",
+"size": 76333
+},
+"mods/trashslot-forge-1.19.2-12.1.0.jar": {
+"sha1": "9eecd5c041c2ade04dd014ae081e4f36a4eaac99",
+"size": 118131,
+"url": "https://mediafilez.forgecdn.net/files/4753/179/trashslot-forge-1.19.2-12.1.0.jar"
+},
+"mods/wthit-1.19.2-forge-5.36.1.jar": {
+"sha1": "7328f178d183795ebcdf181551ac34e61d7c1bf8",
+"size": 818378,
+"url": "https://cdn.modrinth.com/data/6AQIaxuO/versions/npP4TGVm/wthit-1.19.2-forge-5.36.1.jar"
+},
+"updater/launcher.jar": {
+"sha1": "ce0a1392474440856c8e8fa4a521de42c8fd62c2",
+"size": 63404
+}
+}
+}
