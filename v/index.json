@@ -2,6 +2,11 @@
  "schema": 1,
  "versions": [
   {
+   "folder": "test-5",
+   "number": 5,
+   "version": "test"
+  },
+  {
    "folder": "test-4",
    "number": 4,
    "version": "test"
@@ -9,11 +14,6 @@
   {
    "folder": "test-3",
    "number": 3,
-   "version": "test"
-  },
-  {
-   "folder": "test-2",
-   "number": 2,
    "version": "test"
   }
  ]

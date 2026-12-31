@@ -17,24 +17,24 @@
       "compatiblePlatforms": [],
       "files": {
         "config/curios-client.toml": {
-          "size": "684",
+          "size": "688",
           "editable": false,
-          "sha1": "c259c19412cf5fd71434122b677146b93f63d2ae"
+          "sha1": "5fdaea7f00aa26152ce5f093f44e9ba1b0ce714c"
         },
         "kubejs/client_scripts/pipeline_test.js": {
           "size": "207",
           "editable": false,
-          "sha1": "eafe15b462da2a3822be5f8294f4c9b8fdf42791"
+          "sha1": "6c587de50d8275dd86bf9f2be58c8e67139918ab"
         },
         "kubejs/pack_server_files.json": {
-          "size": "4438",
+          "size": "4571",
           "editable": false,
-          "sha1": "8f4d8e5af68b894ee423442653ed783a1e8bbcb7"
+          "sha1": "5a2bef324f9180ec11d5881d5a12cfc70794808f"
         },
         "kubejs/server_scripts/pipeline_test.js": {
           "size": "224",
           "editable": false,
-          "sha1": "1845260e57311eb11a1d55f13c145c7796cd24d3"
+          "sha1": "3acc97caa40a61d1d7a4f832b9f909a16d4136bb"
         },
         "licenses/resource_packs.txt": {
           "size": "1981",
@@ -71,17 +71,17 @@
           "sha1": "e9b9b994e0c1600bcb76384d208c067568beb2a3",
           "murmur": "1543979934"
         },
-        "mods/MouseTweaks-forge-mc1.19-2.23.jar": {
-          "size": "75983",
-          "editable": false,
-          "sha1": "9d6e76a331c0598edb6293dc658af2d1672864b4",
-          "murmur": "2506249165"
-        },
         "mods/PuzzlesLib-v4.4.3-1.19.2-Forge.jar": {
           "size": "395272",
           "editable": false,
           "sha1": "ad531f214a2def16ff670cc94c0ea2ab40773b09",
           "murmur": "868018196"
+        },
+        "mods/appleskin-forge-mc1.19-2.4.2.jar": {
+          "size": "46991",
+          "editable": false,
+          "sha1": "20f4e36e5c78bdef303683ccb96d77b2036da3ce",
+          "murmur": "271456054"
         },
         "mods/architectury-6.6.92-forge.jar": {
           "size": "559099",
@@ -108,10 +108,10 @@
           "murmur": "3310488925"
         },
         "mods/creativecommon-1.3.0.jar": {
-          "size": "1503811",
+          "size": "1504082",
           "editable": false,
-          "sha1": "d6851ca22d256bc01f5db6d68f96750bbb5eee80",
-          "murmur": "1591007033"
+          "sha1": "dd5f45c5325d90e3e6cdb3a6afd97ee15611c980",
+          "murmur": "590518387"
         },
         "mods/curios-forge-1.19.2-5.1.6.4.jar": {
           "size": "288916",
@@ -221,12 +221,6 @@
           "sha1": "cdb59cac42a434bb74359f5b1bfa90c44733d9e0",
           "murmur": "1750285159"
         },
-        "resourcepacks/Fancy_Beds-v4.2.zip": {
-          "size": "271419",
-          "editable": false,
-          "sha1": "40e5ffd45f5c2865ef86760b137ea308ff1a7203",
-          "murmur": "1351490486"
-        },
         "resourcepacks/Golden crit.zip": {
           "size": "36306",
           "editable": false,
@@ -278,9 +272,9 @@
       },
       "merges": {
         "options.txt": {
-          "size": "1076",
+          "size": "1039",
           "editable": true,
-          "sha1": "3f1bf3ff105d8eabbae6d6891c1237fcd5726353"
+          "sha1": "f79d04547c5ff3c60696dc9670815fe5ed399ae9"
         }
       }
     }
