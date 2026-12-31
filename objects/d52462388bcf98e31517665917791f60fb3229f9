@@ -5,7 +5,7 @@
 "forge": "43.3.9",
 "files": {
 "kubejs/server_scripts/pipeline_test.js": {
-"sha1": "184de22225242e499119a7e1ac6876a6dbfeb47a",
+"sha1": "f59dde84ebd89a44afa6a6ed97588a8539c24511",
 "size": 224
 },
 "mods/Bookshelf-Forge-1.19.2-16.3.20.jar": {
@@ -63,8 +63,8 @@
 "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/qqCHdFw2/cloth-config-8.3.134-forge.jar"
 },
 "mods/creativecommon-1.3.0.jar": {
-"sha1": "8af5db9e93c5d086b08a900a4bfdfe2171fc1658",
-"size": 1504027
+"sha1": "fbfa86c87cdd8ed61ea362feab51053b3886cefe",
+"size": 1504138
 },
 "mods/curios-forge-1.19.2-5.1.6.4.jar": {
 "sha1": "a55e17db774bd5ab957966a09b42297ceafc70e1",
@@ -116,8 +116,8 @@
 "url": "https://cdn.modrinth.com/data/6AQIaxuO/versions/npP4TGVm/wthit-1.19.2-forge-5.36.1.jar"
 },
 "updater/launcher.jar": {
-"sha1": "5179811318bd08a6d393922a85462ab72a9fcb60",
-"size": 56619
+"sha1": "197a7420cde24daa8dfa0938767ead04c0c63aa7",
+"size": 63364
 }
 }
 }
