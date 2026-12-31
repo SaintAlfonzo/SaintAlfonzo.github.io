@@ -5,7 +5,7 @@
 "forge": "43.3.9",
 "files": {
 "kubejs/server_scripts/pipeline_test.js": {
-"sha1": "1845260e57311eb11a1d55f13c145c7796cd24d3",
+"sha1": "3acc97caa40a61d1d7a4f832b9f909a16d4136bb",
 "size": 224
 },
 "mods/Bookshelf-Forge-1.19.2-16.3.20.jar": {
@@ -33,6 +33,11 @@
 "size": 395272,
 "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/UbCrBSit/PuzzlesLib-v4.4.3-1.19.2-Forge.jar"
 },
+"mods/appleskin-forge-mc1.19-2.4.2.jar": {
+"sha1": "20f4e36e5c78bdef303683ccb96d77b2036da3ce",
+"size": 46991,
+"url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/forge-mc1.19-2.4.2/appleskin-forge-mc1.19-2.4.2.jar"
+},
 "mods/architectury-6.6.92-forge.jar": {
 "sha1": "16fad847d50aa4363180c73afb782e76d53f3656",
 "size": 559099,
@@ -52,14 +57,18 @@
 "size": 314084,
 "url": "https://mediafilez.forgecdn.net/files/4751/735/balm-forge-1.19.2-4.6.0.jar"
 },
+"mods/cebroken-1.jar": {
+"sha1": "68b7519f879c99a5913ab4b123afe6ef7ea62824",
+"size": 686
+},
 "mods/cloth-config-8.3.134-forge.jar": {
 "sha1": "e2a3a4e9eeae37b7e79aa8e72bb2834675fe4fe5",
 "size": 1176412,
 "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/qqCHdFw2/cloth-config-8.3.134-forge.jar"
 },
 "mods/creativecommon-1.3.0.jar": {
-"sha1": "8af5db9e93c5d086b08a900a4bfdfe2171fc1658",
-"size": 1504027
+"sha1": "dd5f45c5325d90e3e6cdb3a6afd97ee15611c980",
+"size": 1504082
 },
 "mods/curios-forge-1.19.2-5.1.6.4.jar": {
 "sha1": "a55e17db774bd5ab957966a09b42297ceafc70e1",
@@ -111,8 +120,8 @@
 "url": "https://cdn.modrinth.com/data/6AQIaxuO/versions/npP4TGVm/wthit-1.19.2-forge-5.36.1.jar"
 },
 "updater/launcher.jar": {
-"sha1": "5179811318bd08a6d393922a85462ab72a9fcb60",
-"size": 56619
+"sha1": "197a7420cde24daa8dfa0938767ead04c0c63aa7",
+"size": 63364
 }
 }
 }
