@@ -24,17 +24,17 @@
         "kubejs/client_scripts/pipeline_test.js": {
           "size": "207",
           "editable": false,
-          "sha1": "6c587de50d8275dd86bf9f2be58c8e67139918ab"
+          "sha1": "97695f24a2a4ce7c5206b4bb22c23dd3deac76dc"
         },
         "kubejs/pack_server_files.json": {
           "size": "4571",
           "editable": false,
-          "sha1": "5a2bef324f9180ec11d5881d5a12cfc70794808f"
+          "sha1": "e53eaa15fc770dfe9d82293f725d3e7dc9676252"
         },
         "kubejs/server_scripts/pipeline_test.js": {
           "size": "224",
           "editable": false,
-          "sha1": "3acc97caa40a61d1d7a4f832b9f909a16d4136bb"
+          "sha1": "4104a9ff6beaeb5d480ef11b998a3dd84293efee"
         },
         "licenses/resource_packs.txt": {
           "size": "1981",
@@ -108,10 +108,10 @@
           "murmur": "3310488925"
         },
         "mods/creativecommon-1.3.0.jar": {
-          "size": "1504082",
+          "size": "1504556",
           "editable": false,
-          "sha1": "dd5f45c5325d90e3e6cdb3a6afd97ee15611c980",
-          "murmur": "590518387"
+          "sha1": "7898d7bab324955aa56a81c8ec3461ab03955d1a",
+          "murmur": "2609843314"
         },
         "mods/curios-forge-1.19.2-5.1.6.4.jar": {
           "size": "288916",
